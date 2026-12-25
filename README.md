@@ -4,6 +4,8 @@
 [![MCP: Streamable HTTP](https://img.shields.io/badge/MCP-Streamable_HTTP-5A45FF?style=flat-square)](https://modelcontextprotocol.io/)
 [![OAuth 2.1](https://img.shields.io/badge/Auth-OAuth_2.1-0A7B83?style=flat-square)](https://cloud.coinrule.com/docs/mcp/connecting-your-ai-assistant)
 [![Works with Claude, ChatGPT, and Grok](https://img.shields.io/badge/Works_with-Claude_%7C_ChatGPT_%7C_Grok-111827?style=flat-square)](https://cloud.coinrule.com/docs/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-coinrule-com-coinrule-mcp-ai-trading-4434e8e4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-coinrule-com-coinrule-mcp-ai-trading-4434e8e4)
+
 
 *Last updated July 22, 2026*
 
